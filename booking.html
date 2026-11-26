@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registan Travel - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Registan Travel</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="booking.html" class="active">Booking</a>
+        </nav>
+    </header>
+
+    <main class="booking-container">
+
+        <h1>Book Your Tour</h1>
+
+        <form id="bookingForm" novalidate>
+
+            <div class="form-group">
+                <label for="name" class="required">Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="form-group">
+                <label for="email" class="required">Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="form-group">
+                <label for="tour" class="required">Select Tour</label>
+
+                <select id="tour">
+                    <option value="35">Old Tashkent Walk - 35 USD</option>
+                    <option value="120">Registan &amp; Gur-e-Amir - 120 USD</option>
+                    <option value="210">Khiva Itchan Kala - 210 USD</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="travellers" class="required">
+                    Number of Travellers
+                </label>
+
+                <input type="number" id="travellers"
+                       min="1" max="12" value="1">
+            </div>
+
+            <div class="form-group">
+                <label for="date" class="required">Travel Date</label>
+                <input type="date" id="date">
+            </div>
+
+            <div id="totalPrice">
+                Total: 1 × 35 USD = 35 USD
+            </div>
+
+            <button type="submit" class="submit-button">
+                Submit Booking
+            </button>
+
+            <div id="errorMessage"></div>
+
+            <div id="successMessage"></div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Registan Travel. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
